@@ -23,3 +23,30 @@ let someNumber = 33;
 let stringNumber = String(someNumber);
 console.log(stringNumber)
 console.log(typeof stringNumber);
+
+
+// -------------------------Operations----------------
+let value = 3
+let negValue = -value
+console.log(negValue)
+
+let str1 = "hello"
+let str2 = "Anika"
+
+let str3 = str1 + str2
+console.log(str3); //this is easy
+
+//but problem
+console.log("1" + 2 );
+console.log(1 + "2");
+//both gives 12
+console.log("1" + 2 + 2);
+//gives122
+console.log(1 + 2 +"2");
+//but this gives 32 so this indicates execution if string first all in string and if last then first thing gets priority but it is not appriciate have brackets to clear confusion.
+console.log(3 + 4 * 5 % 3); //mul->add->modulo but it is not standard.
+
+
+console.log(+true)
+
+// for more https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Increment
